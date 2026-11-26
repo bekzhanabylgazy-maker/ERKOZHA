@@ -1,0 +1,6 @@
+src/
+data/
+*.bat
+*.md
+*.txt
+.git/
